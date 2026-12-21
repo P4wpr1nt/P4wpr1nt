@@ -1,9 +1,14 @@
 ˚₊‧꒰ა 𓂋 ໒꒱ ‧₊˚
 
+“Sorry to keep you waiting!”
+
 <img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/a2336818-b260-4367-81b7-60288f56b885" />
 
+˚₊‧꒰ა 𓂋 ໒꒱ ‧₊˚
 
 Make sure to read my Pronouns.CC for DNI list and additional info! 
+
+<img width="393" height="35" alt="image" src="https://github.com/user-attachments/assets/b6816181-b5f3-4abe-80d8-67766c25c5d8" />
 
 Pony Town specific:
 
