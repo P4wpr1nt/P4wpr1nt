@@ -21,3 +21,7 @@ Pony Town specific:
 🪽At any time, for any reason, I may distance myself from you or Pony Town as a whole. This is a “me” thing, not a “you” thing. It is for mental health. 
 
 🪽I love interacting with others! Don’t be shy to say hi, I swear I’m sweet. <3 
+
+🪽 I don’t really associate myself with the areas I sit in aside from the Pokémon area or docks…so please don’t lump me in with any problematic individuals in, say, the Sonic area. For some areas, I’m only there because my friend is. 
+
+🪽I do not add people on PT, sorry! If you’d like to see me again, you know where to find me! 
