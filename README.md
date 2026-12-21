@@ -25,3 +25,6 @@ Pony Town specific:
 🪽 I don’t really associate myself with the areas I sit in aside from the Pokémon area or docks…so please don’t lump me in with any problematic individuals. Sometimes I’m only present in a certain place because my friend’s there.
 
 🪽I do not add people on PT, sorry! If you’d like to see me again, you know where to find me! 
+
+🪽I do block and hide freely for whatever reason. 
+
