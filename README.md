@@ -1,16 +1,13 @@
-WIP
+Make sure to read my Pronouns.CC for DNI list and additional info! 
 
-<!--
-**P4wpr1nt/P4wpr1nt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Pony Town specific:
 
-Here are some ideas to get you started:
+🪽Feel free to come up and cuddle/hide behind me! I adore sitting with others. I may move away for whatever reason and if I do, please don’t take it personally. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🪽Do not hump my pony or you will be permanently blocked.
+
+🪽W2I only unless I initiate a conversation in public chat, otherwise I cannot see your message. 
+
+🪽At any time, for any reason, I may distance myself from you or Pony Town as a whole. This is a “me” thing, not a “you” thing. It is for mental health. 
+
+🪽I love interacting with others! Don’t be shy to say hi, I swear I’m sweet. <3 
