@@ -1,5 +1,8 @@
 ˚₊‧꒰ა 𓂋 ໒꒱ ‧₊˚
 
+<img width="400" height="225" alt="image" src="https://github.com/user-attachments/assets/a2336818-b260-4367-81b7-60288f56b885" />
+
+
 Make sure to read my Pronouns.CC for DNI list and additional info! 
 
 Pony Town specific:
